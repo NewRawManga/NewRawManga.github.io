@@ -4,72 +4,72 @@
     {
       "id": "ad-1",
       "name": "Ad Section 1",
-      "enabled": false,
-      "code": "<script>\n  atOptions = {\n    'key' : '16a5ea2b615e678027a10458f305d3e8',\n    'format' : 'iframe',\n    'height' : 90,\n    'width' : 728,\n    'params' : {}\n  };\n</script>\n<script src=\"https://agilelookout.com/16a5ea2b615e678027a10458f305d3e8/invoke.js\"></script>\n<script>\n  atOptions = {\n    'key' : '6736f762925b63de22999e015376ca80',\n    'format' : 'iframe',\n    'height' : 250,\n    'width' : 300,\n    'params' : {}\n  };\n</script>\n<script src=\"https://agilelookout.com/6736f762925b63de22999e015376ca80/invoke.js\"></script>\n<script>\n  atOptions = {\n    'key' : '7304e34a389561f0dc18bb08137c0716',\n    'format' : 'iframe',\n    'height' : 90,\n    'width' : 728,\n    'params' : {}\n  };\n</script>\n<script src=\"https://www.highrevenueformat.com/7304e34a389561f0dc18bb08137c0716/invoke.js\"></script>",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/367981a4a61d8171a71b062171d97800\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/367981a4a61d8171a71b062171d97800\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/367981a4a61d8171a71b062171d97800\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/d16acc82f969bb73189c3c5e3aaa5007\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/d16acc82f969bb73189c3c5e3aaa5007\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/d16acc82f969bb73189c3c5e3aaa5007\"></script>",
       "placement": "start",
       "between": "5"
     },
     {
       "id": "ad-2",
       "name": "Ad Section 2",
-      "enabled": false,
-      "code": "<script>\n  atOptions = {\n    'key' : '18490a80fdc92812627f072f19292079',\n    'format' : 'iframe',\n    'height' : 50,\n    'width' : 320,\n    'params' : {}\n  };\n</script>\n<script src=\"https://agilelookout.com/18490a80fdc92812627f072f19292079/invoke.js\"></script>",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/aa60b787124fa7bdcead8bd7f0a1acf9\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/aa60b787124fa7bdcead8bd7f0a1acf9\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/aa60b787124fa7bdcead8bd7f0a1acf9\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/670a8c5fced238bc109af901b8dfe6ec\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/670a8c5fced238bc109af901b8dfe6ec\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/670a8c5fced238bc109af901b8dfe6ec\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/96585b9405f02ca57f50940f45dc8204\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/96585b9405f02ca57f50940f45dc8204\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/96585b9405f02ca57f50940f45dc8204\"></script>",
       "placement": "between",
       "between": "2"
     },
     {
       "id": "ad-3",
       "name": "Ad Section 3",
-      "enabled": false,
-      "code": "<script src=\"https://agilelookout.com/e0/9f/ed/e09fed848790e548093c367632e3e0ab.js\"></script>",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/9c16cf2d064fa922111dc8d06126f2d3\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/9c16cf2d064fa922111dc8d06126f2d3\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/9c16cf2d064fa922111dc8d06126f2d3\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/6f07c054572f99fe9099cadeaab9521a\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/6f07c054572f99fe9099cadeaab9521a\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/6f07c054572f99fe9099cadeaab9521a\"></script>",
       "placement": "start",
       "between": "5"
     },
     {
       "id": "ad-4",
       "name": "Ad Section 4",
-      "enabled": false,
-      "code": "<script>\n  atOptions = {\n    'key' : '1e74ca09a591bd8988a6f04fa8c9689a',\n    'format' : 'iframe',\n    'height' : 250,\n    'width' : 300,\n    'params' : {}\n  };\n</script>\n<script src=\"https://www.highrevenueformat.com/1e74ca09a591bd8988a6f04fa8c9689a/invoke.js\"></script>",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/25e458298c3a72fedbc641486bf3e55d\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/25e458298c3a72fedbc641486bf3e55d\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/25e458298c3a72fedbc641486bf3e55d\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/01894ea722635fb2ec48d7847937a012\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/01894ea722635fb2ec48d7847937a012\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/01894ea722635fb2ec48d7847937a012\"></script>",
       "placement": "start",
       "between": "5"
     },
     {
       "id": "ad-5",
       "name": "Ad Section 5",
-      "enabled": false,
-      "code": "<script>\n  atOptions = {\n    'key' : '71bf6d7866b1e8fa3208b38b0ad6718c',\n    'format' : 'iframe',\n    'height' : 60,\n    'width' : 468,\n    'params' : {}\n  };\n</script>\n<script src=\"https://www.highrevenueformat.com/71bf6d7866b1e8fa3208b38b0ad6718c/invoke.js\"></script>\n<script>\n  atOptions = {\n    'key' : '1e74ca09a591bd8988a6f04fa8c9689a',\n    'format' : 'iframe',\n    'height' : 250,\n    'width' : 300,\n    'params' : {}\n  };\n</script>\n<script src=\"https://www.highrevenueformat.com/1e74ca09a591bd8988a6f04fa8c9689a/invoke.js\"></script>",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/589efe6dd4b1b94f1ce931360c26b123\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/589efe6dd4b1b94f1ce931360c26b123\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/589efe6dd4b1b94f1ce931360c26b123\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/f70fcab474e0b8f487dd533445ce8ab7\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/f70fcab474e0b8f487dd533445ce8ab7\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/f70fcab474e0b8f487dd533445ce8ab7\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/b759fd0d66283b5447b2369faf914c1c\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/b759fd0d66283b5447b2369faf914c1c\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/3342f5af23f7a0a9a4797216c21f1442\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/3342f5af23f7a0a9a4797216c21f1442\"></script>",
       "placement": "start",
       "between": "11"
     },
     {
       "id": "ad-6",
       "name": "Ad Section 6",
-      "enabled": false,
-      "code": "<script>\n  atOptions = {\n    'key' : '71bf6d7866b1e8fa3208b38b0ad6718c',\n    'format' : 'iframe',\n    'height' : 60,\n    'width' : 468,\n    'params' : {}\n  };\n</script>\n<script src=\"https://www.highrevenueformat.com/71bf6d7866b1e8fa3208b38b0ad6718c/invoke.js\"></script>\n<script>\n  atOptions = {\n    'key' : '1e74ca09a591bd8988a6f04fa8c9689a',\n    'format' : 'iframe',\n    'height' : 250,\n    'width' : 300,\n    'params' : {}\n  };\n</script>\n<script src=\"https://www.highrevenueformat.com/1e74ca09a591bd8988a6f04fa8c9689a/invoke.js\"></script>",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/829d4da248771ed4f7b1f0a957cc16b2\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/829d4da248771ed4f7b1f0a957cc16b2\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/829d4da248771ed4f7b1f0a957cc16b2\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/e6f6f8c321e52f22c40bb3ceda4eba26\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/e6f6f8c321e52f22c40bb3ceda4eba26\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/e6f6f8c321e52f22c40bb3ceda4eba26\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/133cc03701d48391485adf289626bd7d\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/133cc03701d48391485adf289626bd7d\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/133cc03701d48391485adf289626bd7d\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/b983562d81051afa5b5854ac376ce79b\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/b983562d81051afa5b5854ac376ce79b\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/b983562d81051afa5b5854ac376ce79b\"></script>",
       "placement": "between",
       "between": "8"
     },
     {
       "id": "ad-7",
       "name": "Ad Section 7",
-      "enabled": false,
-      "code": "<script>\n  atOptions = {\n    'key' : '16a5ea2b615e678027a10458f305d3e8',\n    'format' : 'iframe',\n    'height' : 90,\n    'width' : 728,\n    'params' : {}\n  };\n</script>\n<script src=\"https://agilelookout.com/16a5ea2b615e678027a10458f305d3e8/invoke.js\"></script>\n<script>\n  atOptions = {\n    'key' : '7304e34a389561f0dc18bb08137c0716',\n    'format' : 'iframe',\n    'height' : 90,\n    'width' : 728,\n    'params' : {}\n  };\n</script>\n<script src=\"https://www.highrevenueformat.com/7304e34a389561f0dc18bb08137c0716/invoke.js\"></script>",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/1f8c68782f3828302f4719d69dfda015\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/1f8c68782f3828302f4719d69dfda015\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/1f8c68782f3828302f4719d69dfda015\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/13401bfc2731d9de72c78d0ef1808e77\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/13401bfc2731d9de72c78d0ef1808e77\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/13401bfc2731d9de72c78d0ef1808e77\"></script>",
       "placement": "between",
       "between": "3"
     },
     {
       "id": "ad-8",
       "name": "Ad Section 8",
-      "enabled": false,
-      "code": "<script>\n  atOptions = {\n    'key' : '16a5ea2b615e678027a10458f305d3e8',\n    'format' : 'iframe',\n    'height' : 90,\n    'width' : 728,\n    'params' : {}\n  };\n</script>\n<script src=\"https://agilelookout.com/16a5ea2b615e678027a10458f305d3e8/invoke.js\"></script>\n<script>\n  atOptions = {\n    'key' : '7304e34a389561f0dc18bb08137c0716',\n    'format' : 'iframe',\n    'height' : 90,\n    'width' : 728,\n    'params' : {}\n  };\n</script>\n<script src=\"https://www.highrevenueformat.com/7304e34a389561f0dc18bb08137c0716/invoke.js\"></script>",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/e96cffecc0660d9a28156f5f8d12ba6d\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/e96cffecc0660d9a28156f5f8d12ba6d\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/e96cffecc0660d9a28156f5f8d12ba6d\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/7b53e9eebe1ce31eeda1622b7078defb\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/7b53e9eebe1ce31eeda1622b7078defb\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/7b53e9eebe1ce31eeda1622b7078defb\"></script>",
       "placement": "between",
       "between": "5"
     },
     {
       "id": "ad-9",
       "name": "Ad Section 9",
-      "enabled": false,
-      "code": "<script>\n  atOptions = {\n    'key' : '16a5ea2b615e678027a10458f305d3e8',\n    'format' : 'iframe',\n    'height' : 90,\n    'width' : 728,\n    'params' : {}\n  };\n</script>\n<script src=\"https://agilelookout.com/16a5ea2b615e678027a10458f305d3e8/invoke.js\"></script>\n<script>\n  atOptions = {\n    'key' : '6736f762925b63de22999e015376ca80',\n    'format' : 'iframe',\n    'height' : 250,\n    'width' : 300,\n    'params' : {}\n  };\n</script>\n<script src=\"https://agilelookout.com/6736f762925b63de22999e015376ca80/invoke.js\"></script>\n<script>\n  atOptions = {\n    'key' : '7304e34a389561f0dc18bb08137c0716',\n    'format' : 'iframe',\n    'height' : 90,\n    'width' : 728,\n    'params' : {}\n  };\n</script>\n<script src=\"https://www.highrevenueformat.com/7304e34a389561f0dc18bb08137c0716/invoke.js\"></script>",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/ec8953f63434a1f025c210bbcc56fa9b\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/ec8953f63434a1f025c210bbcc56fa9b\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/ec8953f63434a1f025c210bbcc56fa9b\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/6c86409a7ac3c7d0a1490bcf396e5f79\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/6c86409a7ac3c7d0a1490bcf396e5f79\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/6c86409a7ac3c7d0a1490bcf396e5f79\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/b22ecfc82c3533c822779cc75685fd98\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/b22ecfc82c3533c822779cc75685fd98\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/b22ecfc82c3533c822779cc75685fd98\"></script>",
       "placement": "end",
       "between": "5"
     }
