@@ -1,55 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://newrawmanga.github.io/</loc></url>
-  <url><loc>https://newrawmanga.github.io/manga.html?slug=the-fragrant-flowers-bloom-dignifiedly</loc></url>
-  <url><loc>https://newrawmanga.github.io/manga.html?slug=one-piece</loc></url>
-  <url><loc>https://newrawmanga.github.io/manga.html?slug=days</loc></url>
-  <url><loc>https://newrawmanga.github.io/manga.html?slug=boku-to-roboko</loc></url>
-  <url><loc>https://newrawmanga.github.io/manga.html?slug=the-four-knights-of-the-apocalypse</loc></url>
-  <url><loc>https://newrawmanga.github.io/manga.html?slug=blue-lock</loc></url>
-  <url><loc>https://newrawmanga.github.io/manga.html?slug=boruto-two-blue-vortex</loc></url>
-  <url><loc>https://newrawmanga.github.io/manga.html?slug=adults-war</loc></url>
-  <url><loc>https://newrawmanga.github.io/manga.html?slug=witch-watch</loc></url>
-  <url><loc>https://newrawmanga.github.io/manga.html?slug=nue-no-onmyouji</loc></url>
-  <url><loc>https://newrawmanga.github.io/manga.html?slug=ultimate-exorcist-kiyoshi</loc></url>
-  <url><loc>https://newrawmanga.github.io/manga.html?slug=kanon-master</loc></url>
-  <url><loc>https://newrawmanga.github.io/manga.html?slug=haru-formula</loc></url>
-  <url><loc>https://newrawmanga.github.io/manga.html?slug=animal-signal</loc></url>
-  <url><loc>https://newrawmanga.github.io/manga.html?slug=kingdom-raw</loc></url>
-  <url><loc>https://newrawmanga.github.io/manga.html?slug=kagurabachi</loc></url>
+  <url><loc>https://rawmangajap2.github.io/</loc></url>
+  <url><loc>https://rawmangajap2.github.io/manga.html?slug=the-fragrant-flowers-bloom-dignifiedly</loc></url>
+  <url><loc>https://rawmangajap2.github.io/manga.html?slug=one-piece</loc></url>
+  <url><loc>https://rawmangajap2.github.io/manga.html?slug=days</loc></url>
+  <url><loc>https://rawmangajap2.github.io/manga.html?slug=boku-to-roboko</loc></url>
+  <url><loc>https://rawmangajap2.github.io/manga.html?slug=the-four-knights-of-the-apocalypse</loc></url>
+  <url><loc>https://rawmangajap2.github.io/manga.html?slug=blue-lock</loc></url>
+  <url><loc>https://rawmangajap2.github.io/manga.html?slug=boruto-two-blue-vortex</loc></url>
+  <url><loc>https://rawmangajap2.github.io/manga.html?slug=adults-war</loc></url>
+  <url><loc>https://rawmangajap2.github.io/manga.html?slug=witch-watch</loc></url>
+  <url><loc>https://rawmangajap2.github.io/manga.html?slug=nue-no-onmyouji</loc></url>
+  <url><loc>https://rawmangajap2.github.io/manga.html?slug=ultimate-exorcist-kiyoshi</loc></url>
+  <url><loc>https://rawmangajap2.github.io/manga.html?slug=kanon-master</loc></url>
+  <url><loc>https://rawmangajap2.github.io/manga.html?slug=haru-formula</loc></url>
+  <url><loc>https://rawmangajap2.github.io/manga.html?slug=animal-signal</loc></url>
+  <url><loc>https://rawmangajap2.github.io/manga.html?slug=kingdom-raw</loc></url>
+  <url><loc>https://rawmangajap2.github.io/manga.html?slug=kagurabachi</loc></url>
   <url>
-    <loc>https://newrawmanga.github.io/chapter.html?slug=kingdom-raw-jap-890</loc>
+    <loc>https://rawmangajap2.github.io/chapter.html?slug=kingdom-raw-jap-890</loc>
     <lastmod>2026-10-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://newrawmanga.github.io/chapter.html?slug=kingdom-raw-eng-890</loc>
+    <loc>https://rawmangajap2.github.io/chapter.html?slug=kingdom-raw-eng-890</loc>
     <lastmod>2026-10-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://newrawmanga.github.io/chapter.html?slug=one-piece-raw-jap-1195</loc>
+    <loc>https://rawmangajap2.github.io/chapter.html?slug=one-piece-raw-jap-1195</loc>
     <lastmod>2026-10-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://newrawmanga.github.io/chapter.html?slug=one-piece-raw-eng-1195</loc>
+    <loc>https://rawmangajap2.github.io/chapter.html?slug=one-piece-raw-eng-1195</loc>
     <lastmod>2026-10-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://newrawmanga.github.io/chapter.html?slug=boku-to-roboko-raw-300</loc>
+    <loc>https://rawmangajap2.github.io/chapter.html?slug=boku-to-roboko-raw-300</loc>
     <lastmod>2026-10-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://newrawmanga.github.io/chapter.html?slug=one-piece-raw-1200</loc>
+    <loc>https://rawmangajap2.github.io/chapter.html?slug=one-piece-raw-1200</loc>
     <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rawmangajap2.github.io/chapter.html?slug=one-piece-raw-1201</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
